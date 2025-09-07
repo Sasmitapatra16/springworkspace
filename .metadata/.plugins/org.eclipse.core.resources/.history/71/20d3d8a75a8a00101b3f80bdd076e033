@@ -1,0 +1,34 @@
+package com.workshop;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+@Component
+public class Employee {
+	private String employeeName;
+	private int employeeId;
+	public Employee() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	public String getEmployeeName() {
+		return employeeName;
+	}
+	@Value("sasmita")
+	public void setEmployeeName(String employeeName) {
+		this.employeeName = employeeName;
+	}
+	@Value("10")
+	public int getEmployeeId() {
+		return employeeId;
+	}
+	
+	public void setEmployeeId(int employeeId) {
+		this.employeeId = employeeId;
+	}
+	@Override
+	public String toString() {
+		return "Employee [employeeName=" + employeeName + ", employeeId=" + employeeId + "]";
+	}
+
+}
+

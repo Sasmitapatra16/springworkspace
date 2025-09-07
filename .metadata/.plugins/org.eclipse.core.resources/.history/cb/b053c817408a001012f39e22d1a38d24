@@ -1,0 +1,8 @@
+package com.workshop.basics;
+
+public class EmployeeMain {
+	public static void main(String[] args) {
+		
+	}
+
+}

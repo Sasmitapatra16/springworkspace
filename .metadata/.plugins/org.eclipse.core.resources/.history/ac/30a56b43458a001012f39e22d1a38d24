@@ -1,0 +1,14 @@
+package com.workshop.basics;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+public class EmployeeMain {
+	public static void main(String[] args) {
+		//create IoCContainer
+		ApplicationContext context=new AnnotationConfigApplicationContext("com.workshop.bascis");
+		//get the java object that is spring bean
+		Employee employee=(Employee)context.getBean("employee");
+		System.out.println(employee);
+	}
+
+}
